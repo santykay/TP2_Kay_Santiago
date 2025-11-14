@@ -1,0 +1,48 @@
+    1  lsblk
+    2  sudo fdisk /dev/sdd
+    3  lsblk
+    4  sudo fdisk /dev/sdd
+    5  lsblk -f
+    6  sudo mkswap /dev/sdd6
+    7  sudo swapon /dev/sdd6
+    8  free
+    9  free -h
+   10  swapon --show
+   11  sudo pvcreate /dev/sdd5
+   12  sudo fdisk /dev/sdc
+   13  lsblk
+   14  sudo fdisk /dev/sdc
+   15  lsblk
+   16  sudo fdisk /dev/sdc
+   17  lsblk
+   18  sudo fdisk -l /dev/sdc
+   19  sudo pvcreate /dev/sdd2 /dev/sdd3 /dev/sdd5 /dev/sdd6 /dev/sdc1 /dev/sdc2
+   20  sudo pvs
+   21  sudo swapoff /dev/sdd6
+   22  swapon --show
+   23  sudo pvcreate /dev/sdd2 /dev/sdd3 /dev/sdd5 /dev/sdd6 /dev/sdc1 /dev/sdc2
+   24  sudo pvs
+   25  sudo vgcreate vg_datos /dev/sdc1 /dev/sdd2
+   26  sudo vgs
+   27  sudo pvs
+   28  sudo vgcreate vg_datos /dev/sdc1 /dev/sdd2
+   29  sudo vgcrate vg_web /dev/sdc2
+   30  sudo vgcreate vg_web /dev/sdc2
+   31  sudo pvs
+   32  sudo lvcreate -L 1G vg_web -n lv_web1
+   33  sudo lvcreate -L 512M vg_web -n lv_web2
+   34  sudo lvcreate -L 512M vg_web -n lv_web3
+   35  sudo lvs
+   36  sudo mkfs.ext4 /dev/mapper/vg_web-lv_web1
+   37  sudo mkfs.ext4 /dev/mapper/vg_web-lv_web2
+   38  sudo mkfs.ext4 /dev/mapper/vg_web-lv_web3
+   39  sudo lsblk -f
+   40  sudo lvs
+   41  pwd
+   42  git clone https://github.com/santykay/TP2_Kay_Santiago.git
+   43  cd TP2_Kay_Santiago/
+   44  ls
+   45  sudo pvs > pvs.txt
+   46  sudo vgs > vgs.txt
+   47  sudo lvs > lvs.txt
+   48  history > historial_lvm.txt
